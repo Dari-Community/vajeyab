@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f6f2" />
+    <meta
+      name="description"
+      content="واژه‌یاب؛ فرهنگ کوچک و زنده برای واژه‌های زبان دری."
+    />
+    <title>واژه‌یاب | گنجینه واژه‌های دری</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="واژه‌یاب، صفحه اصلی">
+          <span class="brand-mark">و</span
+          ><span>واژه‌یاب<span class="brand-dot">.</span></span>
+        </a>
+        <div class="topbar-right">
+          <span class="status-dot"></span><span>گنجینه‌ای برای زبان دری</span
+          ><span class="topbar-divider"></span>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div class="intro-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-line"></span> واژه‌ها، ریشه‌های هویت ما
+            </div>
+            <h1>
+              هر واژه،<br /><span class="highlight-word">جهانی از معنا</span
+              ><span class="title-period">.</span>
+            </h1>
+            <p class="intro-text">
+              واژه‌های زبان دری را کشف کن؛ معنی‌شان را بخوان، در جمله ببین و
+              گنجینهٔ واژگانت را بزرگ‌تر بساز.
+            </p>
+            <div class="intro-meta">
+              <span class="meta-icon">✳</span> ساده، روشن و ساخته‌شده برای
+              دوست‌داران زبان دری
+            </div>
+          </div>
+          <aside class="intro-art" aria-label="تزئینات تایپوگرافی">
+            <div class="art-orbit orbit-a"></div>
+            <div class="art-orbit orbit-b"></div>
+            <span class="art-letter letter-main">د</span
+            ><span class="art-letter letter-small">ی</span>
+            <span class="art-caption">زبانِ ما<br />خانهٔ ماست</span>
+            <span class="art-spark spark-a">✳</span
+            ><span class="art-spark spark-b">✦</span>
+          </aside>
+        </section>
+
+        <section class="search-panel bento-card" aria-label="جست‌وجوی واژه">
+          <div class="search-label">
+            <span class="search-symbol">⌕</span
+            ><label for="searchInput">دنبال چه واژه‌ای می‌گردی؟</label>
+          </div>
+          <div class="search-control">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="مثلاً مهربانی، پگاه، همدلی..."
+              autocomplete="off"
+            />
+            <button
+              id="clearSearch"
+              class="clear-button"
+              type="button"
+              aria-label="پاک کردن جست‌وجو"
+            >
+              ×
+            </button>
+            <span class="search-shortcut">جست‌وجو</span>
+          </div>
+          <div class="search-hint">
+            <span class="hint-dot"></span> جست‌وجو در واژه، معنی و مثال‌ها
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="word-of-day bento-card">
+            <div class="card-topline">
+              <span class="card-kicker"
+                ><span class="tiny-star">✳</span> انتخاب امروز</span
+              ><span class="date-pill">واژهٔ روز</span>
+            </div>
+            <div class="daily-content">
+              <div>
+                <div class="daily-word">پگاه</div>
+                <p class="daily-meaning">نخستین روشنایی صبح؛ آغاز روز</p>
+              </div>
+              <div class="daily-glyph">پ</div>
+            </div>
+            <div class="daily-example">
+              <span>در جمله</span> «پگاه، کوه‌ها در نور نرم صبح پیدا شدند.»
+            </div>
+          </article>
+          <article class="stats-card bento-card">
+            <div class="stats-icon">✳</div>
+            <div class="stats-number" id="totalWords">۱۲</div>
+            <div class="stats-title">واژهٔ نمونه</div>
+            <p>این گنجینه با کمک جامعه بزرگ‌تر می‌شود.</p>
+            <div class="stats-foot">
+              <span class="stats-bar"></span><span>شروع یک مجموعه</span>
+            </div>
+          </article>
+          <article class="quote-card bento-card">
+            <div class="quote-mark">“</div>
+            <p>زبان تنها وسیلهٔ سخن‌گفتن نیست؛ بخشی از حافظه و هویت ماست.</p>
+            <span>یادداشتی از واژه‌یاب</span>
+            <div class="quote-decoration">دری</div>
+          </article>
+        </section>
+
+        <section class="dictionary-section">
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow section-eyebrow">کشف و یادگیری</div>
+              <h2>گنجینهٔ واژه‌ها</h2>
+            </div>
+            <div class="result-count" id="resultCount">
+              ۱۲ واژه <span>در مجموعه</span>
+            </div>
+          </div>
+          <div
+            class="filter-row"
+            id="categoryFilters"
+            aria-label="دسته‌بندی واژه‌ها"
+          >
+            <button
+              class="filter-chip active"
+              data-category="همه"
+              type="button"
+            >
+              همهٔ واژه‌ها <span>۱۲</span>
+            </button>
+            <button class="filter-chip" data-category="زندگی" type="button">
+              زندگی
+            </button>
+            <button class="filter-chip" data-category="احساس" type="button">
+              احساس
+            </button>
+            <button class="filter-chip" data-category="طبیعت" type="button">
+              طبیعت
+            </button>
+            <button class="filter-chip" data-category="روزمره" type="button">
+              روزمره
+            </button>
+          </div>
+          <div class="word-grid" id="wordGrid" aria-live="polite"></div>
+          <div class="contribute-banner">
+            <div class="contribute-icon">＋</div>
+            <div>
+              <strong>جای یک واژهٔ دیگر خالی‌ست!</strong>
+              <p>واژه‌های ارزشمند دری با مشارکت شما زنده می‌مانند.</p>
+            </div>
+            <a
+              href="https://github.com/Dari-Community"
+              target="_blank"
+              rel="noreferrer"
+              >مشارکت در پروژه <span>↗</span></a
+            >
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <a class="footer-brand" href="#">واژه‌یاب<span>.</span></a
+        ><span>ساخته‌شده با عشق به زبان دری</span
+        ><span class="footer-flag">دری کامیونتی · 🇦🇫</span>
+      </footer>
+    </div>
+  </body>
+</html>
